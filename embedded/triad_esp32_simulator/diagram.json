@@ -39,5 +39,11 @@
     ["btn1:1.l", "esp:GND.1", "black", ["v0"]],
     ["btn1:2.l", "esp:D18", "green", ["v0"]]
   ],
+  "serialMonitor": {
+  "display": "always",
+  "newline": "lf",
+  "convertEol": false,
+  "collapse": false
+  },
   "dependencies": {}
 }
